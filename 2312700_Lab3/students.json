@@ -1,0 +1,18 @@
+﻿{
+  "sinhvien": [
+    {
+      "MSSV": "1234567",
+      "hoten": "Lý Ngọc Thảo Nguyên",
+      "tuoi": 20,
+      "diem": 8.5,
+      "tongiao": false
+    },
+    {
+      "MSSV": "1234476",
+      "hoten": "Nguyễn Văn B",
+      "tuoi": 20,
+      "diem": 8,
+      "tongiao": true
+    }
+  ]
+}
